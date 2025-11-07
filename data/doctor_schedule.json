@@ -1,0 +1,24 @@
+{
+  "working_hours": {
+    "monday": ["09:00", "17:00"],
+    "tuesday": ["09:00", "17:00"],
+    "wednesday": ["09:00", "17:00"],
+    "thursday": ["09:00", "17:00"],
+    "friday": ["09:00", "15:00"],
+    "saturday": null,
+    "sunday": null
+  },
+  "slot_interval_minutes": 15,
+  "existing_bookings": [
+    {
+      "booking_id": "APPT-2025-100",
+      "date": "2025-11-07",
+      "start_time": "10:00",
+      "end_time": "10:30",
+      "appointment_type": "consultation",
+      "patient": {"name": "Alice Smith", "email": "alice@example.com", "phone": "+1-555-0001"},
+      "reason": "Checkup",
+      "confirmation_code": "CFM100"
+    }
+  ]
+}
